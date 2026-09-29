@@ -6,7 +6,7 @@ An out of order CPU running DOOM on an FPGA
 
 
 # Resources
-https://rsbao.github.io/projects/ooo/
+https://rsbao.github.io/projects/ooo/ \n
 https://people.csail.mit.edu/bthom/micro18.pdf
 https://pages.cs.wisc.edu/~sinclair/courses/cs752/fall2020/handouts/lecture/08-advanced-ooo.pdf
 https://github.com/rsd-devel/rsd
